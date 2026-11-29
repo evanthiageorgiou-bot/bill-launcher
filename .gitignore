@@ -1,0 +1,8 @@
+minecraft/
+.venv/
+build/
+dist/
+__pycache__/
+logs/
+*.AppImage
+*.AppDir/
