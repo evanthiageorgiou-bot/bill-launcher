@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bill Launcher – Offline Minecraft Launcher for Linux</title>
+<style>
+:root{--bg:#0f1311;--card:#171d1a;--text:#e8efe9;--muted:#9aa89e;--accent:#5fbf3f;--accent2:#3f8f28;--line:#26302b;--code:#0a0d0b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f8f5;--card:#fff;--text:#16201a;--muted:#5a6a5f;--accent:#3f8f28;--accent2:#2f7a1b;--line:#dde5dc;--code:#eef2ec}}
+:root[data-theme="light"]{--bg:#f6f8f5;--card:#fff;--text:#16201a;--muted:#5a6a5f;--accent:#3f8f28;--accent2:#2f7a1b;--line:#dde5dc;--code:#eef2ec}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.block{width:28px;height:28px;border-radius:4px;background:linear-gradient(var(--accent) 0 35%,#7a5230 35%);box-shadow:inset 0 0 0 2px rgba(0,0,0,.2)}
+nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--text)}
+.hero{text-align:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 16px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);font-size:18px;max-width:560px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--accent);color:#08140a;font-weight:700;padding:14px 28px;border-radius:10px;text-decoration:none;font-size:17px}
+.btn:hover{background:var(--accent2);color:#fff}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line);margin-left:10px}
+.btn.alt:hover{background:var(--card);color:var(--text)}
+.meta{color:var(--muted);font-size:14px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+h2{font-size:28px;margin:48px 0 8px}
+.sub{color:var(--muted);margin:0 0 20px}
+.step{display:flex;gap:14px;margin-bottom:18px}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#08140a;font-weight:700;display:grid;place-items:center}
+.step b{display:block}
+pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-x:auto;margin:8px 0 0;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;position:relative}
+.copy{position:absolute;top:8px;right:8px;background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:6px;font-size:12px;padding:3px 9px;cursor:pointer}
+.note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 18px;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:520px){nav a{display:none}.btn.alt{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="logo"><div class="block"></div>Bill Launcher</div>
+  <div><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a></div>
+</nav>
+
+<header class="hero">
+  <h1>Minecraft, <span>your way</span>.<br>Just pick a name and play.</h1>
+  <p>A modern, dark-themed offline Minecraft launcher for Linux. No account needed, every version from 1.0 to 26.x, one click to launch.</p>
+  <!-- EDIT THIS LINK: put the URL of your AppImage (e.g. a GitHub Releases link) -->
+  <a class="btn" id="dl" href="https://github.com/YOUR-USERNAME/bill-launcher/releases/latest" target="_blank" rel="noopener">⬇ Download AppImage</a>
+  <a class="btn alt" href="#install">How to install</a>
+  <div class="meta">Linux x86_64 · AppImage · ~40 MB · no installation required</div>
+</header>
+
+<section id="features">
+  <div class="grid">
+    <div class="card"><h3>▶ One-click Play</h3><p>Client, libraries, assets and the right Java runtime (8, 17, 21 or 25) are downloaded and SHA1-verified automatically, with live progress.</p></div>
+    <div class="card"><h3>🗂 Installations</h3><p>Create profiles for any release, snapshot, or old alpha/beta. Search, filter, rename, delete or open the folder.</p></div>
+    <div class="card"><h3>👤 Offline accounts</h3><p>Multiple usernames with proper offline-mode UUIDs, so you keep the same identity on cracked servers.</p></div>
+    <div class="card"><h3>⚙ Full settings</h3><p>RAM slider, resolution and fullscreen, custom Java binary, extra JVM arguments and custom game folder.</p></div>
+    <div class="card"><h3>🧩 Old &amp; new formats</h3><p>Handles both modern (1.13+) and legacy version JSON, extracts natives and wires up the log4j config.</p></div>
+    <div class="card"><h3>🌑 Dark UI</h3><p>A clean tkinter interface with Play, Installations and Settings pages, dialogs and toasts.</p></div>
+  </div>
+</section>
+
+<section id="install">
+  <h2>Install in 3 steps</h2>
+  <p class="sub">Works on most modern Linux distributions.</p>
+  <div class="step"><div class="num">1</div><div><b>Download</b>Grab <code>BillLauncher-x86_64.AppImage</code> with the button above.</div></div>
+  <div class="step"><div class="num">2</div><div style="min-width:0;flex:1"><b>Make it executable</b>
+<pre><button class="copy">Copy</button>chmod +x BillLauncher-x86_64.AppImage</pre></div></div>
+  <div class="step"><div class="num">3</div><div style="min-width:0;flex:1"><b>Run it</b>
+<pre><button class="copy">Copy</button>./BillLauncher-x86_64.AppImage</pre></div></div>
+  <div class="note"><b style="color:var(--text)">Doesn’t start?</b> On Ubuntu 22.04+ install FUSE with <code>sudo apt install libfuse2t64</code> (or <code>libfuse2</code> on older releases), or run it with <code>--appimage-extract-and-run</code>.</div>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <div class="grid">
+    <div class="card"><h3>Where are my worlds?</h3><p>Game files live in <code>~/MinecraftLauncher/minecraft/</code>. Worlds are in the <code>saves</code> folder.</p></div>
+    <div class="card"><h3>Does multiplayer work?</h3><p>Yes, on offline-mode servers. Premium-only servers will reject offline sessions.</p></div>
+    <div class="card"><h3>Do I need Java?</h3><p>No. The launcher downloads the correct Mojang Java runtime for each version.</p></div>
+    <div class="card"><h3>Something broke</h3><p>Check <code>~/MinecraftLauncher/logs/launcher-error.log</code> and the game logs in <code>minecraft/logs/</code>.</p></div>
+  </div>
+</section>
+
+<footer>
+  Bill Launcher is an unofficial project and is not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Studios. If you enjoy the game, please support the developers by buying it.
+</footer>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.parentElement.textContent.replace('Copy','').trim();
+    try{navigator.clipboard.writeText(t)}catch(e){}
+    b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500);
+  });
+});
+</script>
+</body>
+</html>
