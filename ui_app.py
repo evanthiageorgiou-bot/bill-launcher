@@ -820,7 +820,7 @@ class PlayPage(tk.Frame):
     def _open_folder(self):
         path = self.app.settings.game_root()
         os.makedirs(path, exist_ok=True)
-        subprocess.Popen(["xdg-open", path])
+        (os.startfile(path) if os.name == "nt" else subprocess.Popen(["xdg-open", path]))
 
     def _reinstall(self):
         inst = self._current_install()
@@ -965,7 +965,7 @@ class InstallationsPage(tk.Frame):
                       do_delete)
 
     def _folder(self):
-        subprocess.Popen(["xdg-open", self.app.settings.game_root()])
+        (os.startfile(self.app.settings.game_root()) if os.name == "nt" else subprocess.Popen(["xdg-open", self.app.settings.game_root()]))
 
     def _new(self):
         NewInstallDialog(self.app)

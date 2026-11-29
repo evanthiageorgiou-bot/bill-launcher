@@ -492,6 +492,11 @@ class JavaRuntime:
         raw = http_get(JAVA_RUNTIMES_URL, timeout=30)
         data = json.loads(raw.decode("utf-8", "replace"))
         key = os_name()
+        if key == "windows":
+            key = {"x86_64": "windows-x64", "x86": "windows-x86",
+                   "arm64": "windows-arm64"}.get(arch_name(), "windows-x64")
+        elif key == "osx":
+            key = "mac-os-arm64" if arch_name() == "arm64" else "mac-os"
         if key not in data:
             raise RuntimeError("No Java runtime list for %s" % key)
         return data[key]
@@ -595,8 +600,10 @@ class JavaRuntime:
                 return c
         # some packages nest the jre one level deep
         for dirpath, dirnames, filenames in os.walk(base):
-            if os.path.basename(dirpath) == "bin" and "java" in filenames:
-                return os.path.join(dirpath, "java")
+            if os.path.basename(dirpath) == "bin":
+                for exe in ("java", "java.exe"):
+                    if exe in filenames:
+                        return os.path.join(dirpath, exe)
         return None
 
     def java_version_string(self, java_bin):
