@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" aria-label="Bill Launcher">
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="#000000"/>
+  <text x="63" y="97" font-family="DejaVu Sans, sans-serif" font-size="80"
+        font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+</svg>

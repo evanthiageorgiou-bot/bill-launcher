@@ -1,13 +1,13 @@
 # Build Instructions
 
-Full build instructions will be available on [the Prism Launcher website](https://prismlauncher.org/wiki/development/build-instructions/).
+Full build instructions will be available on [the Bill Launcher website](https://prismlauncher.org/wiki/development/build-instructions/).
 
 ## Getting the source
 
 Clone the source code using git, and grab all the submodules. This is generic for all platforms you want to build on.
 ```
-git clone --recursive https://github.com/Pegoku/PrismLauncher-cracked
-cd PrismLauncher-cracked
+git clone --recursive https://github.com/Pegoku/BillLauncher
+cd BillLauncher
 ```
 
 ## Linux

@@ -1,13 +1,13 @@
-name: prismlauncher
+name: billlauncher
 license: GPL-3.0-only
 base: core20
-website: https://prismlauncher.org/
-source-code: https://github.com/PrismLauncher/PrismLauncher
-issues: https://github.com/PrismLauncher/PrismLauncher/issues
-donation: https://opencollective.com/prismlauncher
-contact: https://discord.gg/prismlauncher
+website: https://github.com/evanthiageorgiou-bot/bill-launcher
+source-code: https://github.com/evanthiageorgiou-bot/bill-launcher
+issues: https://github.com/evanthiageorgiou-bot/bill-launcher/issues
+donation: https://github.com/evanthiageorgiou-bot/bill-launcher
+contact: https://github.com/evanthiageorgiou-bot/bill-launcher/issues
 summary: A custom Minecraft launcher with modpack support
-adopt-info: prismlauncher
+adopt-info: billlauncher
 
 grade: devel
 confinement: strict
@@ -17,9 +17,9 @@ architectures:
   - build-on: arm64
 
 parts:
-  prismlauncher:
+  billlauncher:
     parse-info:
-      - usr/share/metainfo/org.prismlauncher.PrismLauncher.metainfo.xml
+      - usr/share/metainfo/org.billlauncher.BillLauncher.metainfo.xml
     plugin: cmake
     build-packages:
       - default-jdk-headless
@@ -30,7 +30,7 @@ parts:
     override-pull: |
       snapcraftctl pull
       # Fix the icon reference in the desktop file
-      sed -i.bak -e 's|Icon=org.prismlauncher.PrismLauncher|Icon=/usr/share/icons/hicolor/scalable/apps/org.prismlauncher.PrismLauncher.svg|g' program_info/org.prismlauncher.PrismLauncher.desktop.in
+      sed -i.bak -e 's|Icon=org.billlauncher.BillLauncher|Icon=/usr/share/icons/hicolor/scalable/apps/org.billlauncher.BillLauncher.svg|g' program_info/org.billlauncher.BillLauncher.desktop.in
       # Remove the build directory so that local development doesn't interfere with Snap compilation
       rm -rf build
     cmake-generator: Ninja
@@ -41,10 +41,10 @@ parts:
       - "-DLauncher_BUILD_PLATFORM=snap"
 
 apps:
-  prismlauncher:
-    common-id: org.prismlauncher.PrismLauncher
-    desktop: usr/share/applications/org.prismlauncher.PrismLauncher.desktop
-    command: usr/bin/prismlauncher
+  billlauncher:
+    common-id: org.billlauncher.BillLauncher
+    desktop: usr/share/applications/org.billlauncher.BillLauncher.desktop
+    command: usr/bin/billlauncher
     extensions:
       - kde-neon
     plugs:

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" aria-label="Bill Launcher">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1B4C"/>
+      <stop offset="1" stop-color="#4263EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="99.2" cy="26.2" r="5.8" fill="#7DD3FC"/>
+  <text x="63" y="97" font-family="DejaVu Sans, sans-serif" font-size="80"
+        font-weight="bold" fill="#F8FAFC" text-anchor="middle">B</text>
+</svg>

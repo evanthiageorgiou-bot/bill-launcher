@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 /*
- *  Prism Launcher - Minecraft Launcher
+ *  Bill Launcher - Minecraft Launcher
  *  Copyright (C) 2022 icelimetea <fr3shtea@outlook.com>
  *  Copyright (C) 2022 solonovamax <solonovamax@12oclockpoint.com>
  *  Copyright (C) 2022 TheKodeToad <TheKodeToad@proton.me>
@@ -52,7 +52,7 @@
  *      limitations under the License.
  */
 
-package org.prismlauncher.utils;
+package org.billlauncher.utils;
 
 import java.applet.Applet;
 import java.io.File;
@@ -62,7 +62,7 @@ import java.lang.invoke.MethodType;
 import java.lang.reflect.Field;
 import java.lang.reflect.Modifier;
 
-import org.prismlauncher.utils.logging.Log;
+import org.billlauncher.utils.logging.Log;
 
 public final class ReflectionUtils {
 

@@ -369,7 +369,7 @@ public:
         actionAddToPATH = TranslatedAction(MainWindow);
         actionAddToPATH->setObjectName(QStringLiteral("actionAddToPATH"));
         actionAddToPATH.setTextId(QT_TRANSLATE_NOOP("MainWindow", "Install to &PATH"));
-        actionAddToPATH.setTooltipId(QT_TRANSLATE_NOOP("MainWindow", "Install a prismlauncher symlink to /usr/local/bin"));
+        actionAddToPATH.setTooltipId(QT_TRANSLATE_NOOP("MainWindow", "Install a billlauncher symlink to /usr/local/bin"));
         all_actions.append(&actionAddToPATH);
         #endif
 
@@ -2010,7 +2010,7 @@ void MainWindow::globalSettingsClosed()
     updateThemeMenu();
     updateStatusCenter();
     // This needs to be done to prevent UI elements disappearing in the event the config is changed
-    // but Prism Launcher exits abnormally, causing the window state to never be saved:
+    // but Bill Launcher exits abnormally, causing the window state to never be saved:
     APPLICATION->settings()->set("MainWindowState", saveState().toBase64());
     update();
 }

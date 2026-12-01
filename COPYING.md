@@ -1,7 +1,7 @@
-## Prism Launcher
+## Bill Launcher
 
-     Prism Launcher - Minecraft Launcher
-     Copyright (C) 2022-2023 Prism Launcher Contributors
+     Bill Launcher - Minecraft Launcher
+     Copyright (C) 2022-2023 Bill Launcher Contributors
 
      This program is free software: you can redistribute it and/or modify
      it under the terms of the GNU General Public License as published by

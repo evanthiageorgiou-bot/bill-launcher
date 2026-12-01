@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 /*
- *  Prism Launcher - Minecraft Launcher
+ *  Bill Launcher - Minecraft Launcher
  *  Copyright (C) 2022 icelimetea <fr3shtea@outlook.com>
  *  Copyright (C) 2022 TheKodeToad <TheKodeToad@proton.me>
  *  Copyright (C) 2022 solonovamax <solonovamax@12oclockpoint.com>
@@ -52,12 +52,12 @@
  *      limitations under the License.
  */
 
-package org.prismlauncher.launcher.impl;
+package org.billlauncher.launcher.impl;
 
 import java.lang.invoke.MethodHandle;
 
-import org.prismlauncher.utils.Parameters;
-import org.prismlauncher.utils.ReflectionUtils;
+import org.billlauncher.utils.Parameters;
+import org.billlauncher.utils.ReflectionUtils;
 
 public final class StandardLauncher extends AbstractLauncher {
 

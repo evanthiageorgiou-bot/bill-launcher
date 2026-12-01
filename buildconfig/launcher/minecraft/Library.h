@@ -194,7 +194,7 @@ public: /* methods */
     QString getCompatibleNative(const RuntimeContext & runtimeContext) const;
 
 private: /* methods */
-    /// the default storage prefix used by Prism Launcher
+    /// the default storage prefix used by Bill Launcher
     static QString defaultStoragePrefix();
 
     /// Get the prefix - root of the storage to be used
@@ -215,23 +215,23 @@ protected: /* data */
     /// DEPRECATED URL prefix of the maven repo where the file can be downloaded
     QString m_repositoryURL;
 
-    /// DEPRECATED: Prism Launcher-specific absolute URL. takes precedence over the implicit maven repo URL, if defined
+    /// DEPRECATED: Bill Launcher-specific absolute URL. takes precedence over the implicit maven repo URL, if defined
     QString m_absoluteURL;
 
-    /// Prism Launcher extension - filename override
+    /// Bill Launcher extension - filename override
     QString m_filename;
 
-    /// DEPRECATED Prism Launcher extension - display name
+    /// DEPRECATED Bill Launcher extension - display name
     QString m_displayname;
 
     /**
-     * Prism Launcher-specific type hint - modifies how the library is treated
+     * Bill Launcher-specific type hint - modifies how the library is treated
      */
     QString m_hint;
 
     /**
-     * storage - by default the local libraries folder in Prism Launcher, but could be elsewhere
-     * Prism Launcher specific, because of FTB.
+     * storage - by default the local libraries folder in Bill Launcher, but could be elsewhere
+     * Bill Launcher specific, because of FTB.
      */
     QString m_storagePrefix;
 

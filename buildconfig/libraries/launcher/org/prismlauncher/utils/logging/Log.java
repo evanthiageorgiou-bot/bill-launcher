@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 /*
- *  Prism Launcher - Minecraft Launcher
+ *  Bill Launcher - Minecraft Launcher
  *  Copyright (C) 2022 TheKodeToad <TheKodeToad@proton.me>
  *
  *  This program is free software: you can redistribute it and/or modify
@@ -33,7 +33,7 @@
  *  along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-package org.prismlauncher.utils.logging;
+package org.billlauncher.utils.logging;
 
 import java.io.PrintStream;
 
@@ -46,7 +46,7 @@ public final class Log {
 
     // original before possibly overridden by MC
 	private static final PrintStream OUT = new PrintStream(System.out), ERR = new PrintStream(System.err);
-    private static final boolean DEBUG = Boolean.getBoolean("org.prismlauncher.debug");
+    private static final boolean DEBUG = Boolean.getBoolean("org.billlauncher.debug");
 
     public static void launcher(String message) {
         log(message, Level.LAUNCHER);

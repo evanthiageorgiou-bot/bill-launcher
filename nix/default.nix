@@ -28,7 +28,7 @@
 }:
 
 stdenv.mkDerivation rec {
-  pname = "prismlauncher";
+  pname = "billlauncher";
   inherit version;
 
   src = lib.cleanSource self;
@@ -73,9 +73,9 @@ stdenv.mkDerivation rec {
     in
     ''
       # xorg.xrandr needed for LWJGL [2.9.2, 3) https://github.com/LWJGL/lwjgl/issues/128
-      wrapQtApp $out/bin/prismlauncher \
+      wrapQtApp $out/bin/billlauncher \
         --set LD_LIBRARY_PATH /run/opengl-driver/lib:${libpath} \
-        --prefix PRISMLAUNCHER_JAVA_PATHS : ${lib.makeSearchPath "bin/java" jdks} \
+        --prefix BILLLAUNCHER_JAVA_PATHS : ${lib.makeSearchPath "bin/java" jdks} \
         --prefix PATH : ${lib.makeBinPath [xorg.xrandr]}
     '';
 
@@ -89,7 +89,7 @@ stdenv.mkDerivation rec {
       their associated options with a simple interface.
     '';
     platforms = platforms.linux;
-    changelog = "https://github.com/PrismLauncher/PrismLauncher/releases/tag/${version}";
+    changelog = "https://github.com/evanthiageorgiou-bot/bill-launcher/releases/tag/${version}";
     license = licenses.gpl3Only;
     maintainers = with maintainers; [ minion3665 Scrumplex ];
   };
